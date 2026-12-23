@@ -1,8 +1,8 @@
 cask "gitfs" do
   version "3.0.0"
-  sha256 "b57b7fb9c5855d770529a55944c1065aca21fdd32e92bdcc3c78b1f613b1d0cc"
+  sha256 "e24de777a320f528607002b5297e8f721a5da217b55cb34c44bd5030850d9e35"
 
-  url "https://github.com/vtemian/gitfs/releases/download/macos-v#{version}/GitFS-#{version}-macos-arm64.zip"
+  url "https://github.com/vtemian/gitfs/releases/download/macos-v#{version}/GitFS-#{version}-macos-arm64.pkg"
   name "GitFS"
   desc "Mount a Git branch as a directory and browse its history"
   homepage "https://gitfs.md/"
@@ -15,11 +15,15 @@ cask "gitfs" do
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
-  app "GitFS.app"
-  binary "#{appdir}/GitFS.app/Contents/Helpers/gitfs"
+  pkg "GitFS-#{version}-macos-arm64.pkg"
+  binary "/Applications/GitFS.app/Contents/Helpers/gitfs"
+
+  uninstall pkgutil: "^md\\.gitfs\\.pkg$"
 
   caveats <<~EOS
-    Open GitFS once and enable GitFS in System Settings →
+    Before the first mount, enable GitFS in System Settings →
     General → Login Items & Extensions → File System Extensions.
+    To check the extension from Terminal, run:
+      open /Applications/GitFS.app
   EOS
 end

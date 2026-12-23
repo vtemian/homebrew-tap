@@ -4,15 +4,24 @@ Homebrew packages for [GitFS](https://github.com/vtemian/gitfs), [zag](https://g
 
 ## GitFS
 
-On Apple silicon with macOS 26 or later, install the signed app and its command-line tool.
+On Apple silicon with macOS 26 or later, Homebrew runs the signed installer and links `gitfs` to the helper in `/Applications/GitFS.app`. Enter your Mac administrator password when prompted.
 
 ```sh
 brew install --cask vtemian/tap/gitfs
-open -a GitFS
 gitfs --version
 ```
 
-In **System Settings → General → Login Items & Extensions → File System Extensions**, enable **GitFS**. Then [mount a local repository](https://gitfs.md/docs/mounts/#local-example).
+Before the first mount, enable **GitFS** in **System Settings → General → Login Items & Extensions → File System Extensions**. Run `open /Applications/GitFS.app` in Terminal to check the extension or open its settings.
+
+To switch an existing 3.0.0 ZIP installation managed by Homebrew to the installer, unmount your GitFS volumes and run `brew reinstall --cask vtemian/tap/gitfs`. The app version stays the same.
+
+To try GitFS with a [local repository](https://gitfs.md/docs/mounts/#local-example), follow the setup through `mkdir "$work/mount"`, then run these commands on macOS.
+
+```sh
+gitfs "$work/remote.git" "$work/mount"
+ls "$work/mount"
+umount "$work/mount"
+```
 
 ## Install zag
 
