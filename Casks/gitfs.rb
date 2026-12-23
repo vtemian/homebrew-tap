@@ -1,6 +1,6 @@
 cask "gitfs" do
   version "3.0.0"
-  sha256 "15b65acfbde606d5de80e8651082f34ab39c4560950168822132d2819d741749"
+  sha256 "e24de777a320f528607002b5297e8f721a5da217b55cb34c44bd5030850d9e35"
 
   url "https://github.com/vtemian/gitfs/releases/download/macos-v#{version}/GitFS-#{version}-macos-arm64.pkg"
   name "GitFS"
