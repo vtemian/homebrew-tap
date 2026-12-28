@@ -1,28 +1,28 @@
 class Zipci < Formula
   desc "Self-hosted CI runner using Firecracker snapshots"
   homepage "https://github.com/vtemian/zipci"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vtemian/zipci/releases/download/v0.2.1/zipci-0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "cdfad13cc001c9b0c56d60bd6362d80103d18f16771c5903a2c9cb301f0f1919"
+      url "https://github.com/vtemian/zipci/releases/download/v0.2.2/zipci-0.2.2-aarch64-apple-darwin.tar.gz"
+      sha256 "0e5f93f75ffa9ce923112c7b0798a41529a7263ca5b215fe11fe3ff0ab759fb9"
     end
     on_intel do
-      url "https://github.com/vtemian/zipci/releases/download/v0.2.1/zipci-0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "c3d385ec882422441a71691f92c46f250807aa3c8003411bff6f039c34b8639d"
+      url "https://github.com/vtemian/zipci/releases/download/v0.2.2/zipci-0.2.2-x86_64-apple-darwin.tar.gz"
+      sha256 "47eb949aec6fe9c3ff0ac3acc73d4fe162575bd65ff091bcb92019d24bc23adf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vtemian/zipci/releases/download/v0.2.1/zipci-0.2.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "bc4d2917969be42d6e1fc4c34745980cd77d8e9946f8579f460c94c23d649a44"
+      url "https://github.com/vtemian/zipci/releases/download/v0.2.2/zipci-0.2.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "4a132a254135aa184493a105c7658ac8cfe212e836c0d2f9361b9f2351177e90"
     end
     on_intel do
-      url "https://github.com/vtemian/zipci/releases/download/v0.2.1/zipci-0.2.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "97d49a274a4557edf0b698a0b832a8e9510d20ff9c70043ba7b36ee218500e3f"
+      url "https://github.com/vtemian/zipci/releases/download/v0.2.2/zipci-0.2.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "24783fb6ece03368cdc04acb01a800716b5a80b850e264cd07faa54f06290ac2"
     end
   end
 
